@@ -1,0 +1,13 @@
+name = "Chat Heads"
+filename = "chat_heads-1.3.4-neoforge-26.4.jar"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/Wb5oqrBJ/versions/3udipUbk/chat_heads-1.3.4-neoforge-26.4.jar"
+hash-format = "sha512"
+hash = "d52b7cf1b7ae8e74945b50a34724ef787ed1807ddf2f7e0594b7e2459e077cf71586fb1c4149fabf76f861863db957d0fd765d59d2ea2b732c58637144282850"
+
+[update]
+[update.modrinth]
+mod-id = "Wb5oqrBJ"
+version = "3udipUbk"

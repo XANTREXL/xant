@@ -1,0 +1,13 @@
+name = "InventoryHUD+"
+filename = "inventoryhud.neoforge.26.4-3.4.38.jar"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/Kp2uclYl/versions/7AcP6jcR/inventoryhud.neoforge.26.4-3.4.38.jar"
+hash-format = "sha512"
+hash = "0332d531dad56c83e8c152de99c06e85d17b0135ae073c52a8cb9458ba4dc15dc152c80f140a025674ec9109923ff5972888d202068ca0e2f03aa30d30d3caef"
+
+[update]
+[update.modrinth]
+mod-id = "Kp2uclYl"
+version = "7AcP6jcR"

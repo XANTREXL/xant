@@ -1,0 +1,13 @@
+name = "GraveStone Mod"
+filename = "gravestone-neoforge-1.0.43+26.4.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/RYtXKJPr/versions/CToavU2H/gravestone-neoforge-1.0.43%2B26.4.1.jar"
+hash-format = "sha512"
+hash = "cdb271ac8dc1bba08eafa4a7f792f1777811fb32e1ac675c4bca052af1fe35da5c9b578bb6baa2c1ccb11d00c28fe7acee9ffb720653033ffa1984c39c33984f"
+
+[update]
+[update.modrinth]
+mod-id = "RYtXKJPr"
+version = "CToavU2H"

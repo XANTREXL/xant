@@ -1,0 +1,13 @@
+name = "Inventory Essentials"
+filename = "inventoryessentials-neoforge-26.4-26.4.0.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/Boon8xwi/versions/8yZhpD6Y/inventoryessentials-neoforge-26.4-26.4.0.1.jar"
+hash-format = "sha512"
+hash = "d4d5688bc481a03605ffd1bb0c0c260f8a8c5d1d14e0282708c0f56af8f75caac24ac7b969d7654d2015fa7fde0a5d8bee744ca07e5c67cb0ad03af6c081e77a"
+
+[update]
+[update.modrinth]
+mod-id = "Boon8xwi"
+version = "8yZhpD6Y"

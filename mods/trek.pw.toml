@@ -1,0 +1,13 @@
+name = "Trek"
+filename = "trek-B0.6.2.2.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/h2jngREY/versions/TFjJK1xm/trek-B0.6.2.2.jar"
+hash-format = "sha512"
+hash = "02e118978ab028ce0414eb501df97f968a570913a3af1618e6ac32862cde2e062c7f23695f0f1fde5e1a7e3e0873995ccd0f46c71fc49554c6a57217cf4d32b0"
+
+[update]
+[update.modrinth]
+mod-id = "h2jngREY"
+version = "TFjJK1xm"

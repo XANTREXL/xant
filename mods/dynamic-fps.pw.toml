@@ -1,0 +1,13 @@
+name = "Dynamic FPS"
+filename = "dynamic-fps-3.11.12+minecraft-26.4.0-neoforge.jar"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/LQ3K71Q1/versions/LuOkin3t/dynamic-fps-3.11.12%2Bminecraft-26.4.0-neoforge.jar"
+hash-format = "sha512"
+hash = "ccd6f35d99c1fb1be29ee0e4b3953eb1c419827018f51be1de39ca79f8e3ab50398f025fe313675a46beec3b06895a0a8e299b2a8719436d84c3b4ed79f030bd"
+
+[update]
+[update.modrinth]
+mod-id = "LQ3K71Q1"
+version = "LuOkin3t"

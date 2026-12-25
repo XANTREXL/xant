@@ -1,0 +1,13 @@
+name = "Iris Shaders"
+filename = "iris-neoforge-1.12.5+mc26.4.1.jar"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/YL57xq9U/versions/dTgx1HLS/iris-neoforge-1.12.5%2Bmc26.4.1.jar"
+hash-format = "sha512"
+hash = "b9e2de2c21506acd06cdfefdb6ec3ef61447408108781d907a3e9296e129c99c216244c3baed95880d060c29b5897fc8c8e7906aee789f7e9752832cfa6345f7"
+
+[update]
+[update.modrinth]
+mod-id = "YL57xq9U"
+version = "dTgx1HLS"

@@ -1,8 +1,58 @@
 hash-format = "sha256"
 
 [[files]]
+file = "mods/balm.pw.toml"
+hash = "72f97713af7726f5c19541fa5ea9f5b6e2025c0fff3f3ded0bf14f543465189b"
+metafile = true
+
+[[files]]
+file = "mods/chat-heads.pw.toml"
+hash = "67a21be1a63cac815a81ef12a04fc544efa6c35793cf6103a80a4050d3239667"
+metafile = true
+
+[[files]]
+file = "mods/dynamic-fps.pw.toml"
+hash = "298fc68e9d8e0f31a6a4fde409248250308f76a19b6546c01d3ca42730316cea"
+metafile = true
+
+[[files]]
+file = "mods/easy-anvils.pw.toml"
+hash = "6c46ce618809341711cf25a05eec5f8f691621c230d82c2263cdc48f1fee7e8c"
+metafile = true
+
+[[files]]
+file = "mods/entityculling.pw.toml"
+hash = "b3d4a8865689773cac148ccb4ad093c15de77f7fbf4993b7a7db4e5ceb847097"
+metafile = true
+
+[[files]]
+file = "mods/fallingtree.pw.toml"
+hash = "e2cb673e767b619722061f3ac17f8b3b24bc60f44425992fe27121d6d5ed9846"
+metafile = true
+
+[[files]]
 file = "mods/ferrite-core.pw.toml"
 hash = "ecd9e70faca5584f8cb488905c333f9eeef03193674f03692a7bb32f1283fcdc"
+metafile = true
+
+[[files]]
+file = "mods/gravestone-mod.pw.toml"
+hash = "cf5e820006df83ac2553bdd6501917f8f638ad862f6e3b1feb687311eb649d28"
+metafile = true
+
+[[files]]
+file = "mods/inventory-essentials.pw.toml"
+hash = "0e6ba28334432d557144d6c1d7cc95bc1c55456c4527383e8216bbd938bcc04c"
+metafile = true
+
+[[files]]
+file = "mods/inventoryhudplus.pw.toml"
+hash = "355208956104906412eb26d368fb8be9a0f42d29552c8c96b1cb3fa0e20d9e3b"
+metafile = true
+
+[[files]]
+file = "mods/iris.pw.toml"
+hash = "b33f52361b03d4fa4174844c11dae732f237bdf09f599e8c2e57706ddf333aac"
 metafile = true
 
 [[files]]
@@ -16,11 +66,51 @@ hash = "31ed61301423b6ba0ec7c39df43a4d5f19fe24091e2cb98fafb8fae35d9807fb"
 metafile = true
 
 [[files]]
+file = "mods/lithostitched.pw.toml"
+hash = "959a721d47877fdf3d19b09f98031830c6d19dc156786b43a3fe9773927e89bd"
+metafile = true
+
+[[files]]
 file = "mods/mezzconfig.pw.toml"
 hash = "4291b4253097d11bcfd27437b8c1f5f4d5f66e5d0d6a1e925eabda00b6eb822d"
 metafile = true
 
 [[files]]
+file = "mods/puzzles-lib.pw.toml"
+hash = "157f47bd028e2235cb9a34d033a3e0984561db9f8b16791c7cf17a4253326870"
+metafile = true
+
+[[files]]
 file = "mods/sodium.pw.toml"
 hash = "0703ef2a028e6c651fb300490daa144ec29b740f25752ac7a58f6ee0813a7582"
+metafile = true
+
+[[files]]
+file = "mods/sophisticated-backpacks.pw.toml"
+hash = "d25c4cecd05aebfacd00608ad36855125943d1a9a5fc64f4d499ca32105b4e4c"
+metafile = true
+
+[[files]]
+file = "mods/sophisticated-core.pw.toml"
+hash = "d583c3616d24be61eed60d72ba9a03d71f2e566150b088010e0938cfa9e74b35"
+metafile = true
+
+[[files]]
+file = "mods/terralith.pw.toml"
+hash = "8b47d1c28355d67d48d2bfc3b38041f441aecfdc5fc09c2cb0090e96f35109b7"
+metafile = true
+
+[[files]]
+file = "mods/trek.pw.toml"
+hash = "c18cce06135699c14fa6ec1d34a2e4b9570749ad41a8d113188cac1502b55060"
+metafile = true
+
+[[files]]
+file = "mods/waystones.pw.toml"
+hash = "642f4439b2010ef2841627129518be63f3ce68c53f751262296a1623fff7f05e"
+metafile = true
+
+[[files]]
+file = "mods/worldedit.pw.toml"
+hash = "8c497f4ddcfd09bf6b582ca0262c24ab44eccbcb68d9abc504d185d45e47351d"
 metafile = true

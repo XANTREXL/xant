@@ -1,0 +1,13 @@
+name = "Jade 🔍"
+filename = "Jade-mc26.4-NeoForge-26.4.3.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/nvQzSEkH/versions/TGzBmrcQ/Jade-mc26.4-NeoForge-26.4.3.jar"
+hash-format = "sha512"
+hash = "e2d29e7ec178d6174aa3fb0447d25ecd5134995a8a3413291155361d2124fc6152e681af030e6470a68146006dd0dfbef4664d5594245fbee9a926902758a51f"
+
+[update]
+[update.modrinth]
+mod-id = "nvQzSEkH"
+version = "TGzBmrcQ"

@@ -1,0 +1,13 @@
+name = "Just Enough Items (JEI)"
+filename = "jei-26.4.1-neoforge-32.5.0.18.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/u6dRKJwZ/versions/dxwMsmOi/jei-26.4.1-neoforge-32.5.0.18.jar"
+hash-format = "sha512"
+hash = "666b56c414d6dfa06b593bc3141be277be05de0260a4d8d3d35fbb82e301093348edd2a556b77990b34674acd8d84822b7fec1ea672f200a33db4de0a515e2b6"
+
+[update]
+[update.modrinth]
+mod-id = "u6dRKJwZ"
+version = "dxwMsmOi"

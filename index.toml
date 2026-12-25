@@ -1,0 +1,30 @@
+hash-format = "sha256"
+
+[[files]]
+file = "README.md"
+hash = "123feeee81f3a4e847003344082a1714e32297280d7b7e16c33c9150f715f069"
+
+[[files]]
+file = "mods/ferrite-core.pw.toml"
+hash = "ecd9e70faca5584f8cb488905c333f9eeef03193674f03692a7bb32f1283fcdc"
+metafile = true
+
+[[files]]
+file = "mods/jade.pw.toml"
+hash = "4dcea380e9d8ed538077a639156633d4e307ce606aa27166e44ff8b9f4a75d68"
+metafile = true
+
+[[files]]
+file = "mods/jei.pw.toml"
+hash = "31ed61301423b6ba0ec7c39df43a4d5f19fe24091e2cb98fafb8fae35d9807fb"
+metafile = true
+
+[[files]]
+file = "mods/mezzconfig.pw.toml"
+hash = "4291b4253097d11bcfd27437b8c1f5f4d5f66e5d0d6a1e925eabda00b6eb822d"
+metafile = true
+
+[[files]]
+file = "mods/sodium.pw.toml"
+hash = "0703ef2a028e6c651fb300490daa144ec29b740f25752ac7a58f6ee0813a7582"
+metafile = true

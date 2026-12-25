@@ -86,16 +86,6 @@ hash = "0703ef2a028e6c651fb300490daa144ec29b740f25752ac7a58f6ee0813a7582"
 metafile = true
 
 [[files]]
-file = "mods/sophisticated-backpacks.pw.toml"
-hash = "d25c4cecd05aebfacd00608ad36855125943d1a9a5fc64f4d499ca32105b4e4c"
-metafile = true
-
-[[files]]
-file = "mods/sophisticated-core.pw.toml"
-hash = "d583c3616d24be61eed60d72ba9a03d71f2e566150b088010e0938cfa9e74b35"
-metafile = true
-
-[[files]]
 file = "mods/terralith.pw.toml"
 hash = "8b47d1c28355d67d48d2bfc3b38041f441aecfdc5fc09c2cb0090e96f35109b7"
 metafile = true

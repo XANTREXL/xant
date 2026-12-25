@@ -84,8 +84,3 @@ metafile = true
 file = "mods/waystones.pw.toml"
 hash = "642f4439b2010ef2841627129518be63f3ce68c53f751262296a1623fff7f05e"
 metafile = true
-
-[[files]]
-file = "mods/worldedit.pw.toml"
-hash = "8c497f4ddcfd09bf6b582ca0262c24ab44eccbcb68d9abc504d185d45e47351d"
-metafile = true

@@ -61,6 +61,11 @@ hash = "31ed61301423b6ba0ec7c39df43a4d5f19fe24091e2cb98fafb8fae35d9807fb"
 metafile = true
 
 [[files]]
+file = "mods/journeymap.pw.toml"
+hash = "1daac61b3afe64e759161e123766dfef466063aab183b639250d9cff10805d88"
+metafile = true
+
+[[files]]
 file = "mods/mezzconfig.pw.toml"
 hash = "4291b4253097d11bcfd27437b8c1f5f4d5f66e5d0d6a1e925eabda00b6eb822d"
 metafile = true

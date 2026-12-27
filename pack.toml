@@ -10,4 +10,4 @@ hash = "6fbb18c44f8622b92810c9d7ae933eff63f82c9bbd62e430e02c52202b421960"
 
 [versions]
 minecraft = "26.4.1"
-neoforge = "26.4.1.0"
+neoforge = "26.4.1.0-beta"

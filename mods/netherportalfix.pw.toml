@@ -1,0 +1,13 @@
+name = "NetherPortalFix"
+filename = "netherportalfix-neoforge-26.4-26.4.0.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/nPZr02ET/versions/u2QL4cf5/netherportalfix-neoforge-26.4-26.4.0.1.jar"
+hash-format = "sha512"
+hash = "f3b66892beb4f1a520509291b4ca4e99ac5aefe02e73f6c89a7bb5a1f3519c0a7055ce357d3d10f07d79018fa4405d2837df4339ebdb13de9396b57f72ffa647"
+
+[update]
+[update.modrinth]
+mod-id = "nPZr02ET"
+version = "u2QL4cf5"

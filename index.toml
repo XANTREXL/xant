@@ -41,6 +41,11 @@ hash = "cf5e820006df83ac2553bdd6501917f8f638ad862f6e3b1feb687311eb649d28"
 metafile = true
 
 [[files]]
+file = "mods/guard-villagers.pw.toml"
+hash = "d28b4f0c95ba4caf79a3a2504146b1c68945a7840650f6b543db0798fd61c995"
+metafile = true
+
+[[files]]
 file = "mods/inventory-essentials.pw.toml"
 hash = "0e6ba28334432d557144d6c1d7cc95bc1c55456c4527383e8216bbd938bcc04c"
 metafile = true
@@ -73,6 +78,11 @@ metafile = true
 [[files]]
 file = "mods/mezzconfig.pw.toml"
 hash = "4291b4253097d11bcfd27437b8c1f5f4d5f66e5d0d6a1e925eabda00b6eb822d"
+metafile = true
+
+[[files]]
+file = "mods/netherportalfix.pw.toml"
+hash = "58731d85a4550cb4189311b4869f94b1e72a710d73de466bc3ed050a6a9f3def"
 metafile = true
 
 [[files]]

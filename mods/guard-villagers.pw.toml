@@ -1,0 +1,13 @@
+name = "Guard Villagers"
+filename = "guardvillagers-6.0.0-26.4.0.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/H1sntfo8/versions/wToryInJ/guardvillagers-6.0.0-26.4.0.jar"
+hash-format = "sha512"
+hash = "e4abc8f91614df22bbaa20cfef6ad132deb605d87cb0ad2f005bb251d886524d006108feace49000a75f1a7cc368e5e00c0670af10de1d298459be4a8ef0cbb6"
+
+[update]
+[update.modrinth]
+mod-id = "H1sntfo8"
+version = "wToryInJ"

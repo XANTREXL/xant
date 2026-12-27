@@ -91,16 +91,6 @@ hash = "0703ef2a028e6c651fb300490daa144ec29b740f25752ac7a58f6ee0813a7582"
 metafile = true
 
 [[files]]
-file = "mods/sophisticated-backpacks.pw.toml"
-hash = "8438b4f7734d7397394d98a0805f4fbed1c90f81333e49527b0269dc508905a4"
-metafile = true
-
-[[files]]
-file = "mods/sophisticated-core.pw.toml"
-hash = "71c2f06bcf5e020a825dce10adfcb11ec9ab15a58130464cfd14d24d6d3b67e7"
-metafile = true
-
-[[files]]
 file = "mods/tree-harvester.pw.toml"
 hash = "9fbe9e836aa74a997f3b0052c2ce03fcdcbd818fa6d512188ea41f7d50e705da"
 metafile = true

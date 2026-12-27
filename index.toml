@@ -41,11 +41,6 @@ hash = "cf5e820006df83ac2553bdd6501917f8f638ad862f6e3b1feb687311eb649d28"
 metafile = true
 
 [[files]]
-file = "mods/guard-villagers.pw.toml"
-hash = "d28b4f0c95ba4caf79a3a2504146b1c68945a7840650f6b543db0798fd61c995"
-metafile = true
-
-[[files]]
 file = "mods/inventory-essentials.pw.toml"
 hash = "0e6ba28334432d557144d6c1d7cc95bc1c55456c4527383e8216bbd938bcc04c"
 metafile = true

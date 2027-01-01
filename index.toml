@@ -71,6 +71,11 @@ hash = "e60a2428eb0dfb31f44b1ecf87cee91e7377c2b950438492263a619006cd0e58"
 metafile = true
 
 [[files]]
+file = "mods/lithostitched.pw.toml"
+hash = "959a721d47877fdf3d19b09f98031830c6d19dc156786b43a3fe9773927e89bd"
+metafile = true
+
+[[files]]
 file = "mods/mezzconfig.pw.toml"
 hash = "4291b4253097d11bcfd27437b8c1f5f4d5f66e5d0d6a1e925eabda00b6eb822d"
 metafile = true
@@ -88,6 +93,11 @@ metafile = true
 [[files]]
 file = "mods/sodium.pw.toml"
 hash = "0703ef2a028e6c651fb300490daa144ec29b740f25752ac7a58f6ee0813a7582"
+metafile = true
+
+[[files]]
+file = "mods/terralith.pw.toml"
+hash = "8b47d1c28355d67d48d2bfc3b38041f441aecfdc5fc09c2cb0090e96f35109b7"
 metafile = true
 
 [[files]]

@@ -7,12 +7,12 @@ metafile = true
 
 [[files]]
 file = "mods/chat-heads.pw.toml"
-hash = "67a21be1a63cac815a81ef12a04fc544efa6c35793cf6103a80a4050d3239667"
+hash = "67d2c04a96a31a3b29fdd8ce9479d59cc13e886553750eebe32a28511f93008b"
 metafile = true
 
 [[files]]
 file = "mods/collective.pw.toml"
-hash = "fe15e838c0424744fa0009eead87bf4406587708ea80a4ce2a456504550ae826"
+hash = "b6f5477a640b830758b4d626df97530dbe6fa71177447498027adb57acb3b907"
 metafile = true
 
 [[files]]
@@ -67,7 +67,7 @@ metafile = true
 
 [[files]]
 file = "mods/journeymap.pw.toml"
-hash = "1daac61b3afe64e759161e123766dfef466063aab183b639250d9cff10805d88"
+hash = "e60a2428eb0dfb31f44b1ecf87cee91e7377c2b950438492263a619006cd0e58"
 metafile = true
 
 [[files]]

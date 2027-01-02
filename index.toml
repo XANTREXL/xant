@@ -1,6 +1,11 @@
 hash-format = "sha256"
 
 [[files]]
+file = "mods/ae2.pw.toml"
+hash = "1aa85e8531ee819ac6ad4d5b3a42b1ba5c59e00d751c114e43e61285271fb70f"
+metafile = true
+
+[[files]]
 file = "mods/balm.pw.toml"
 hash = "72f97713af7726f5c19541fa5ea9f5b6e2025c0fff3f3ded0bf14f543465189b"
 metafile = true
@@ -38,6 +43,11 @@ metafile = true
 [[files]]
 file = "mods/gravestone-mod.pw.toml"
 hash = "cf5e820006df83ac2553bdd6501917f8f638ad862f6e3b1feb687311eb649d28"
+metafile = true
+
+[[files]]
+file = "mods/guideme.pw.toml"
+hash = "5e8b6fc8f539af0503534c83fdddb8389ca262178b957e7d28fa324850ecf4c8"
 metafile = true
 
 [[files]]
@@ -96,8 +106,18 @@ hash = "0703ef2a028e6c651fb300490daa144ec29b740f25752ac7a58f6ee0813a7582"
 metafile = true
 
 [[files]]
+file = "mods/standing-on-air.pw.toml"
+hash = "ec2d4704433f2bcd8ffc0fc0a6b26ebe616ecb6605b10cd64646f4b63d6529f3"
+metafile = true
+
+[[files]]
 file = "mods/terralith.pw.toml"
 hash = "8b47d1c28355d67d48d2bfc3b38041f441aecfdc5fc09c2cb0090e96f35109b7"
+metafile = true
+
+[[files]]
+file = "mods/travelersbackpack.pw.toml"
+hash = "9f849e5aad4d783377c77d5897c59e470be6b3bb885f74fd3da39a0a9a705f4c"
 metafile = true
 
 [[files]]

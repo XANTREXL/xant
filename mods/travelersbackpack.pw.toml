@@ -1,0 +1,13 @@
+name = "Traveler's Backpack"
+filename = "travelersbackpack-neoforge-26.4.1-11.5.2.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/rlloIFEV/versions/pNAAvz8O/travelersbackpack-neoforge-26.4.1-11.5.2.jar"
+hash-format = "sha512"
+hash = "6d42089579290dba5507f382917d1267ed4e1c1c9f5472d140fd9210c789e87c8d81d3b347ee2cd6f4dd994cbddbf68607429c366867bc65bb2ca839a07eeced"
+
+[update]
+[update.modrinth]
+mod-id = "rlloIFEV"
+version = "pNAAvz8O"

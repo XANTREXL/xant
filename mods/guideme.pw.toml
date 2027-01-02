@@ -1,0 +1,13 @@
+name = "GuideME"
+filename = "guideme-26.4.3-alpha.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/Ck4E7v7R/versions/KrYHL3VX/guideme-26.4.3-alpha.jar"
+hash-format = "sha512"
+hash = "c3e84909d9d9b44369cb5ce3ff4a4a2572557a191229a641afd6fc27c64ffb179bfa982ff268f96a481639e822a5bdf27884a2e496c016a9373c15fee524e485"
+
+[update]
+[update.modrinth]
+mod-id = "Ck4E7v7R"
+version = "KrYHL3VX"

@@ -1,0 +1,13 @@
+name = "Standing on Air"
+filename = "standing_on_air-universal-26.3-26.4.1-1.2.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/YQfNUZZ2/versions/s81Im5SQ/standing_on_air-universal-26.3-26.4.1-1.2.1.jar"
+hash-format = "sha512"
+hash = "96c1aa2f2ca195680221f71bdd24bebc1794ad985c01047f3412e9f34d5446d005965172a987248720407b86a5417b2f3a24ec2ac8fbd50e440340aa5b4502e0"
+
+[update]
+[update.modrinth]
+mod-id = "YQfNUZZ2"
+version = "s81Im5SQ"

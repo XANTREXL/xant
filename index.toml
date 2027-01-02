@@ -114,3 +114,13 @@ metafile = true
 file = "mods/waystones.pw.toml"
 hash = "642f4439b2010ef2841627129518be63f3ce68c53f751262296a1623fff7f05e"
 metafile = true
+
+[[files]]
+file = "shaderpacks/complementary-reimagined.pw.toml"
+hash = "80af4c44d04126210e622677a7f0331bb6fb17abda4be5fb7fe9561f3a0fe470"
+metafile = true
+
+[[files]]
+file = "shaderpacks/complementary-unbound.pw.toml"
+hash = "27654e2c28fc84bae0a3426d4cb5e08271f4f32f8682ab5a05ce896f763a51c3"
+metafile = true
